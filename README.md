@@ -4,12 +4,6 @@
 
 I'm looking to collaborate on **open source backend projects**, currently learning Spring AI.
 
-Books Read:
-- Java Head First 3rd Edition
-- Spring Security in Action 2nd Edition
-- Designing Data-Intensive Application
-- Refactoring (Martin Fowler)
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loftyyyy/loftyyyy/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/loftyyyy/loftyyyy/output/pacman-contribution-graph.svg">
